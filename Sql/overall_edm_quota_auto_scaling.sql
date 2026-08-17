@@ -1,0 +1,15 @@
+create table if not exists overall_edm_quota_auto_scaling(
+auto_scaling_id bigint not null,
+quota_id bigint null,
+repository_id bigint null,
+scaling_policy_name varchar(255) null,
+current_quota_gb bigint null,
+minimum_quota_gb bigint null,
+maximum_quota_gb bigint null,
+scale_up_threshold_percentage bigint null,
+scale_down_threshold_percentage bigint null,
+scale_increment_gb bigint null,
+cooldown_period_minutes bigint null,
+last_scaling_date varchar(255) null,
+scaling_reason varchar(255) null,
+constraint overall_edm_quota_auto_scaling_pk primary key(auto_scaling_id));
